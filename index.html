@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Raushan Singh | Portfolio</title>
+<title>Raushan Kumar | Portfolio</title>
 <link rel="icon" type="image/jpeg" id="favicon-link">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Outfit:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500&display=swap" rel="stylesheet">
@@ -667,8 +667,7 @@ footer{
   .sk-grid{grid-template-columns:1fr}
   .photo-frame{max-width:280px;margin:0 auto}
   .serv-grid{grid-template-columns:1fr 1fr}
-  footer{flex-direction:column;padding:22px;gap:8px}
-  .fc+.fc::before{display:none}
+  footer{padding:22px;gap:10px}
   /* loader side strips hidden on small screens */
   .ldr-data{display:none}
   .ldr-hlines{display:none}
@@ -737,8 +736,8 @@ footer{
   .fsbmt{font-size:.55rem;padding:13px}
 
   /* Footer */
-  footer{padding:18px}
-  .fc{font-size:.5rem}
+  footer{padding:18px;flex-direction:row;flex-wrap:wrap;justify-content:center;gap:10px}
+  .fc+.fc::before{display:inline;margin-right:10px}
 
   /* Hide custom cursor on touch */
   #cur,#cur-ring{display:none}
@@ -813,7 +812,7 @@ footer{
       <span class="ldr-name">
       <span class="glitch" id="ldr-name-raushan">RAUSHAN</span>
         &nbsp;
-        <span class="glitch gld" id="ldr-name-singh">SINGH</span>
+        <span class="glitch gld" id="ldr-name-singh">KUMAR</span>
       </span>
     </div>
     <div class="ldr-title">CUSTOMER SERVICE ENGINEER &nbsp;·&nbsp; NCR ATLEOS &nbsp;·&nbsp; ATM &amp; CDM SPECIALIST</div>
@@ -832,7 +831,7 @@ footer{
 <main id="main">
 
 <nav id="nav">
-  <a href="#" class="nav-logo">RS<span>.</span>ENGINEER</a>
+  <a href="#" class="nav-logo">RK<span>.</span>ENGINEER</a>
   <ul class="nav-links">
     <li><a href="#about">About</a></li>
     <li><a href="#skills">Skills</a></li>
@@ -855,7 +854,7 @@ footer{
     <h1 class="hero-h1" id="hh">
       HELLO, I'M<br>
       <span class="h-glitch accent" id="hero-name-raushan">RAUSHAN</span><br>
-      <span class="outline">SINGH</span>
+      <span class="outline">KUMAR</span>
     </h1>
     <p class="hero-sub" id="hs">
       <strong>I keep banking alive in the field.</strong> As a Customer Service Engineer at NCR Atleos, I install, configure and repair ATM &amp; CDM machines across banks — ensuring millions can access their money, every single day.
@@ -883,7 +882,7 @@ footer{
   <div class="about-grid">
     <div class="about-visual rv">
       <div class="photo-frame">
-        <img id="profile-img" src="" alt="Raushan Singh — Customer Service Engineer">
+        <img id="profile-img" src="" alt="Raushan Kumar — Customer Service Engineer">
         <div class="photo-overlay"></div>
         <div class="photo-scan"></div>
       </div>
@@ -895,7 +894,7 @@ footer{
       </div>
     </div>
     <div class="about-text rvr">
-      <h3>I'm <strong>Raushan Singh</strong></h3>
+      <h3>I'm <strong>Raushan Kumar</strong></h3>
       <p>A dedicated <strong>Customer Service Engineer at NCR Atleos</strong> — one of the world's most trusted ATM technology companies. My work is on the front lines of banking infrastructure.</p>
       <p>I specialise in the <strong>complete lifecycle of ATM and CDM machines</strong> — from initial software installation and OS-level configuration, to diagnosing and repairing complex hardware faults across every major bank.</p>
       <p>No two days look the same. I thrive under pressure, solve problems fast, and take pride in keeping critical financial infrastructure running when it matters most.</p>
@@ -1007,9 +1006,8 @@ footer{
 </main>
 
 <footer>
-  <div class="fc">Designed for <a href="#">Raushan Singh</a> — Customer Service Engineer · NCR Atleos</div>
-  <br>
-
+  <div class="fc">Designed for <a href="#">Raushan Kumar</a> — Customer Service Engineer · NCR Atleos</div>
+  <div class="fc">Built by <a href="https://anmol2010kumar18-bot.github.io/Portfolio/" target="_blank" rel="noopener">Anmol Kumar</a></div>
   <div class="fc">&lt;/&gt; with ♥ from Bihar, India · 2026</div>
 </footer>
 
@@ -1217,7 +1215,7 @@ const iv=setInterval(()=>{
   }
   // Loader name — wave starts after slide-in (~1.45s)
   wrapLetters(document.getElementById('ldr-name-raushan'),1450,110);
-  wrapLetters(document.getElementById('ldr-name-singh'),1450+7*110+200,110);
+  wrapLetters(document.getElementById('ldr-name-singh'),1450+7*110+200,110); // KUMAR after RAUSHAN
   // Hero name — wave after hero animates in (~1.26s)
   wrapLetters(document.getElementById('hero-name-raushan'),1260,120);
 })();
